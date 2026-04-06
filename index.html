@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <!--pyscript cdn-->
+    <title>My Classmates</title>
+    <style>
+        div{
+            background-color: black;
+            color: white;
+            font-size: 41px
+        }
+    </style>
+</head>
+<body>
+     <!-- the form shenanigans -->
+    <input type="button" py-dblclick="show_students" value="enter">
+    <form>
+        <input type="text" id="name" placeholder="Enter your name"><br>
+        <input type="text" id="section" placeholder="Enter your section"><br>
+        <input type="text" id="favsub" placeholder="Enter your subject"><br>
+        <input type="button" py-dblclick="addclassmate" value="enter">
+        </form>
+    
+</body>
+     <div id="output" style="color: black; font-size: 16px;"></div>
+    <py-script src="main.py"></py-script>
+</html>
